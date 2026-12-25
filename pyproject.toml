@@ -80,8 +80,8 @@ dev = [
   "pytest-cov>=5.0.0",
   "pytest-benchmark>=5.0.0",
   "pytest-mock>=3.10.0",
-  "pyright",
   "poethepoet",
+  "ty>=1.5.0",
 ]
 
 
@@ -92,7 +92,7 @@ show_missing = true
 # uv does not yet support [tool.pdm.scripts], so we skip this for now... https://github.com/astral-sh/uv/issues/5903
 [tool.poe.tasks]
 lint = [
-  { cmd = "uv run pyright" },
+  { cmd = "uv run ty check" },
   { cmd = "uv run ruff check" },
   { cmd = "uv run ruff format --check" },
 ]
