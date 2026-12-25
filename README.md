@@ -76,8 +76,8 @@ Numpy2 and Pillow are installed automatically as dependency.
 from PIL import Image
 import pilgram2
 
-im = Image.open('sample.jpg')
-pilgram2.aden(im).save('sample-aden.jpg')
+im = Image.open("sample.jpg")
+pilgram2.aden(im).save("sample-aden.jpg")
 ```
 
 Similarly, pilgram2 provides css filters and blend modes as a by-product.
@@ -94,8 +94,8 @@ Available css filters on `pilgram2.css`:
 from PIL import Image
 import pilgram2.css
 
-im = Image.open('sample.jpg')
-pilgram2.css.sepia(im).save('sample-sepia.jpg')
+im = Image.open("sample.jpg")
+pilgram2.css.sepia(im).save("sample-sepia.jpg")
 ```
 
 Available blend modes on `pilgram2.css.blending`:
@@ -119,9 +119,9 @@ Available blend modes on `pilgram2.css.blending`:
 from PIL import Image
 import pilgram2.css.blending
 
-backdrop = Image.open('backdrop.jpg')
-source = Image.open('source.jpg')
-pilgram2.css.blending.color(backdrop, source).save('blending.jpg')
+backdrop = Image.open("backdrop.jpg")
+source = Image.open("source.jpg")
+pilgram2.css.blending.color(backdrop, source).save("blending.jpg")
 ```
 
 ## Performance
